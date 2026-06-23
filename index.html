@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sboxd — Dasturiy Muhandis</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <span class="nav-logo">sboxd</span>
+      <ul class="nav-links">
+        <li><a href="#work">ishlar</a></li>
+        <li><a href="#skills">ko'nikmalar</a></li>
+        <li><a href="#thinking">fikrlar</a></li>
+        <li><a href="#contact">aloqa</a></li>
+      </ul>
+      <span class="nav-clock" id="clock"></span>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-status">
+        <span class="pulse"></span>
+        qiziqarli muammolar uchun mavjud
+      </div>
+      <h1 class="hero-title">Dasturiy<br><em>Muhandis.</em></h1>
+      <div class="hero-bottom">
+        <p class="hero-desc">
+          Men tez, halol va ba'zan chiroyli dasturiy ta'minot yozaman. G'oya va bajariladigan
+          fayl o'rtasidagi qatlam — kompilyatorlar, ish vaqtlari, vositalar — meni qiziqtiradi.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-outline">
+            Ishlarni ko'rish
+            <svg class="icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-primary">Bog'lanish</a>
+        </div>
+      </div>
+      <div class="scroll-hint">
+        <svg class="icon-xs" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        pastga
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-label fade"><span class="num">§ 01</span><span>ko'nikmalar &amp; texnologiyalar</span></div>
+      <div class="skills-grid">
+        <div class="skill-col fade">
+          <div class="skill-cat">TILLAR</div>
+          <ul class="skill-list"><li>TypeScript</li><li>Python</li><li>Rust</li><li>Go</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-col fade fade-d1">
+          <div class="skill-cat">FRONTEND</div>
+          <ul class="skill-list"><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>WebGL</li><li>Vite</li></ul>
+        </div>
+        <div class="skill-col fade fade-d2">
+          <div class="skill-cat">BACKEND</div>
+          <ul class="skill-list"><li>Node.js</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li></ul>
+        </div>
+        <div class="skill-col fade fade-d3">
+          <div class="skill-cat">QIZIQISHLAR</div>
+          <ul class="skill-list"><li>Kompilyatorlar</li><li>Tizim dasturlash</li><li>Ochiq manba</li><li>CLI vositalar</li><li>Algoritmlar</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="container">
+      <div class="work-header fade">
+        <div>
+          <div class="section-label" style="margin-bottom:.75rem"><span class="num">§ 02</span><span>tanlangan ishlar</span></div>
+          <h2 class="work-title">Qurilgan narsalar</h2>
+        </div>
+        <a href="#" class="all-link">Barcha loyihalar <svg class="icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card fade">
+          <div class="project-top"><span class="project-num">01</span><div class="project-icons"><svg class="icon-xs" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg><svg class="icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div></div>
+          <h3 class="project-name">Tessera</h3>
+          <p class="project-desc">TypeScript uchun kompilyatsiya vaqtida xavfsiz SQL yaratadigаn yengil so'rov yaratuvchi. Ishlash vaqtida ortiqcha yuklamasiz, to'liq muharrir avtoto'ldirish.</p>
+          <div class="project-tags"><span class="tag">TypeScript</span><span class="tag">Kompilyator</span><span class="tag">SQL</span></div>
+        </div>
+        <div class="project-card fade fade-d1">
+          <div class="project-top"><span class="project-num">02</span><div class="project-icons"><svg class="icon-xs" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg><svg class="icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div></div>
+          <h3 class="project-name">Kestrel</h3>
+          <p class="project-desc">Skript qo'llab-quvvatlash va javoblarni solishtirish imkoniyatiga ega terminal HTTP mijozi. Terminal ichida yashovchi dasturchilar uchun qurilgan.</p>
+          <div class="project-tags"><span class="tag">Rust</span><span class="tag">CLI</span><span class="tag">HTTP</span></div>
+        </div>
+        <div class="project-card fade fade-d2">
+          <div class="project-top"><span class="project-num">03</span><div class="project-icons"><svg class="icon-xs" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><svg class="icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div></div>
+          <h3 class="project-name">Prism</h3>
+          <p class="project-desc">Bitta grammatika ta'rifidan HTML, ANSI, LaTeX kabi bir nechta chiqish formatlarini qo'llab-quvvatlovchi ochiq manba sintaksis ajratish mexanizmi.</p>
+          <div class="project-tags"><span class="tag">Go</span><span class="tag">Tahlil</span><span class="tag">Ochiq manba</span></div>
+        </div>
+        <div class="project-card fade fade-d3">
+          <div class="project-top"><span class="project-num">04</span><div class="project-icons"><svg class="icon-xs" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><svg class="icon-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div></div>
+          <h3 class="project-name">Meridian</h3>
+          <p class="project-desc">To'liq matn qidirish va obuna lenti bilan o'z-o'zini boshqaruvchi havola agregatori. Minimal JavaScript, tez server tomonida rendering.</p>
+          <div class="project-tags"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">HTMX</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="thinking">
+    <div class="container">
+      <div class="section-label fade"><span class="num">§ 03</span><span>nima haqida o'ylayman</span></div>
+      <div class="interests-grid">
+        <div class="interest-item fade">
+          <div class="interest-head"><svg class="icon-xs" viewBox="0 0 24 24"><rect x="2" y="2" width="8" height="8" rx="1"/><rect x="14" y="2" width="8" height="8" rx="1"/><rect x="14" y="14" width="8" height="8" rx="1"/><rect x="2" y="14" width="8" height="8" rx="1"/></svg><h3 class="interest-title">Kompilyator arxitekturasi</h3></div>
+          <p class="interest-body">Matn va ijro chegarasi meni o'ziga jalb qiladi — grammatikalar noaniqlikni qanday bartaraf etadi, IR o'tishlari semantikani qanday qayta shakllantiradi, registr taqsimoti cheksizlikni kremniyga qanday moslashtiradi.</p>
+        </div>
+        <div class="interest-item fade fade-d1">
+          <div class="interest-head"><svg class="icon-xs" viewBox="0 0 24 24"><rect x="2" y="2" width="8" height="8" rx="1"/><rect x="14" y="2" width="8" height="8" rx="1"/><rect x="14" y="14" width="8" height="8" rx="1"/><rect x="2" y="14" width="8" height="8" rx="1"/></svg><h3 class="interest-title">Tizimlar va ishlash samaradorligi</h3></div>
+          <p class="interest-body">Mashinani hurmat qiladigan dasturiy ta'minot yozish. Kesh qatorlari, tarmoqlanishni bashorat qilish, SIMD, qulfdan ozod tuzilmalar — apparat texnika — bu spetsifikatsiya.</p>
+        </div>
+        <div class="interest-item fade fade-d2">
+          <div class="interest-head"><svg class="icon-xs" viewBox="0 0 24 24"><rect x="2" y="2" width="8" height="8" rx="1"/><rect x="14" y="2" width="8" height="8" rx="1"/><rect x="14" y="14" width="8" height="8" rx="1"/><rect x="2" y="14" width="8" height="8" rx="1"/></svg><h3 class="interest-title">Dasturchi vositalari</h3></div>
+          <p class="interest-body">Eng yaxshi IDE — ko'zga ko'rinmaydigan IDE. Men fikr-mulohaza zanjiridagi vositalar yarataman: tezroq, sokinroq, to'g'riroq. REPL, linter, formatter, debugger.</p>
+        </div>
+        <div class="interest-item fade fade-d3">
+          <div class="interest-head"><svg class="icon-xs" viewBox="0 0 24 24"><rect x="2" y="2" width="8" height="8" rx="1"/><rect x="14" y="2" width="8" height="8" rx="1"/><rect x="14" y="14" width="8" height="8" rx="1"/><rect x="2" y="14" width="8" height="8" rx="1"/></svg><h3 class="interest-title">Ochiq manba</h3></div>
+          <p class="interest-body">Ochiq joylashgan kod javobgardir. Men bir nechta kutubxonalarni qo'llab-quvvatlayman, xatolarni topganimda yuqoriga hissa qo'shaman va o'qishga arzigulik o'zgarishlar jurnali yozishga harakat qilaman.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="fade">
+          <div class="section-label" style="margin-bottom:1.5rem"><span class="num">§ 04</span><span>men haqimda</span></div>
+          <p class="about-headline">Men to'g'rilik, mahorat va tez yopiladigan <em>fikr-mulohaza zanjirlari</em>ga ahamiyat beraman.</p>
+          <p class="about-text">Dasturlash, men uchun, ko'p jihatdan kutilmagan holatlarni kamaytirishdan iborat mashqdir. Men o'z mazmunini aytuvchi, buzilganda baland ovozda xato beradigan va o'quvchiga ergashish uchun joy qoldiradigan kod yozaman.</p>
+        </div>
+        <div class="fade fade-d1">
+          <div class="about-card">
+            <div class="about-row"><span class="about-key">holat</span><span class="about-val">ish izlayapman</span></div>
+            <div class="about-row"><span class="about-key">joylashuv</span><span class="about-val">masofaviy</span></div>
+            <div class="about-row"><span class="about-key">tajriba</span><span class="about-val">5+ yil</span></div>
+            <div class="about-row"><span class="about-key">yo'nalish</span><span class="about-val">tizimlar va vositalar</span></div>
+            <div class="about-row"><span class="about-key">tanlangan_til</span><span class="about-val">TypeScript / Rust</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-label fade" style="justify-content:center"><span class="num">§ 05</span><span>aloqa</span></div>
+      <h2 class="contact-title fade">Gaplashaylik.</h2>
+      <p class="contact-desc fade">Qiziqarli muammolar, hamkorliklar yoki kompilyatorlar haqida yaxshi suhbatga ochiqman.</p>
+      <div class="contact-actions fade">
+        <a href="mailto:hello@sboxd.dev" class="btn btn-primary"><svg class="icon-xs" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>hello@sboxd.dev</a>
+        <a href="https://github.com/sboxd" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><svg class="icon-xs" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 sboxd — React + Tailwind bilan qurilgan</span>
+      <span class="footer-dot"><span class="dot"></span>barcha tizimlar normal ishlayapti</span>
+    </div>
+  </footer>
+
+  <script>
+    function updateClock() {
+      document.getElementById('clock').textContent =
+        new Date().toLocaleTimeString('en-US', { hour12: false });
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    const observer = new IntersectionObserver(
+      entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      }),
+      { threshold: 0.15 }
+    );
+    document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
